@@ -1,7 +1,7 @@
 {
-  "name": "Loan Officers Choice | Smart Loan Calculator",
+  "name": "Digaf cal",
   "short_name": "Loan Choice",
-  "description": "Smart Loan Calculator for Loan Officers",
+  "description": "Access beyond limit",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
